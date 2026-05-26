@@ -19,6 +19,6 @@ controller = { path = "../controller" }
 engine = { path = "../engine" }
 ui = { path = "../ui" }
 visuals_drm = { path = "../visuals_drm" }
-log = "0.4.29"
+log = "0.4.30"
 env_logger = "0.11.10"
 rppal = "0.22.1"
